@@ -65,8 +65,8 @@ This document is divided into several sections. The second section talks about t
 
 
 
-## Data Design
-`This section is still empty`
+## Database Design
+![Database design diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/agora_erd.svg)
 
 
 
