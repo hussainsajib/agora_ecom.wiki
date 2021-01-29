@@ -1,3 +1,4 @@
+**Table of Contents**
 <!-- MarkdownTOC -->
 
 - Introduction
@@ -9,6 +10,7 @@
 - Application Overview
 - Specific Requirements
 	- Requirements of Seller/Admin
+- Requirements of Buyer/User
 - Use Cases
 - Design Considerations
 - Architectural Design
@@ -60,9 +62,24 @@ Specific application requirements and major use cases would be discussed later i
 This is an application that is heavily based on interactions (both user and admin) and data. So, the application is expected to do something in a certain way. Also, this is expected to have some features to cater the requirements of the both parties. In our analysis of the requirements, would then segregate the requirements of seller/admin and user/customers.
 
 ### Requirements of Seller/Admin
-The
+* Add new information
+* Modify existing information
+* Delete existing information
+* Query information
+* Dashboard with analysis
+* Run additional queries/analysis
 
-
+## Requirements of Buyer/User
+* View all products
+* View products based on a category
+* View a specific product
+* Add a product to cart
+* Change the quantity of the product in cart
+* View and modify the cart
+* Make payments for the products
+* Check the order
+* Cancel an order
+* Track an order
 
 ## Use Cases
 `This section is still empty`
