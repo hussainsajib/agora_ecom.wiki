@@ -88,7 +88,12 @@ This is an application that is heavily based on interactions (both user and admi
 
 
 ## Design Considerations
-`This section is still empty`
+One of the major design consideration for the application was to make it RESTful. The reasons behind this considerting are:
+* Separation of concern (SOC)
+* Keeping the implementation of front-end independent
+* Serving information with minimal latency
+
+Another major design consideration was to keep things modular and decoupled. This would make the implementation and modification of the application. This would also be congruent to Agile development methodology. Also the implementation would follow Model-View-Controller (MVC) design pattern to follow through with modularity and decoupling principles.
 
 
 
@@ -128,7 +133,8 @@ This is an application that is heavily based on interactions (both user and admi
 
 
 ## References
-`This section is still empty`
+* Shirvani, M. (2011). Software architectural considerations for the development of secure software systems. _7th International Conference on Networked Computing_, 84–88.
+
 
 
 ## Appendices
