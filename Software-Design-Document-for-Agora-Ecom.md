@@ -7,6 +7,8 @@ The purpose of this document remains in line with that common purpose. This docu
 ### Scope
 This document will provide a reference point for designing the actual software. This document will work as a proof of concept and would to demonstrate the operational feasibility of the project. This document should not be used as the alternative for financial feasibility analysis rather can lay the foundation for that. 
 
+The scope of the application would be for a single vendor but should facilitate different types of product categories. The target customer of the application is scoped by the will of the vendor and would facilitate only the customers who are willing to buy products online. 
+
 ### Terminologies
 The following table contains a brief summary of each of the terminologies or tech jargons used in this document. Keep this handy if you are a non-tech person.
 
@@ -25,9 +27,11 @@ This document is divided into several sections. The second section talks about t
 
 
 ## Application Overview
-`This section is still empty`
+The application is a RESTful web service for e-commerce. The main purpose of this application would be to facilitate both buying and selling of unforeseen types of products. Although this application is expected to serve only one vendor, it should make the management of the product lines effortless. The vendor should also be able to sell different types of products using this platform.
 
+From the buyer's point-of-view, this application should be as effortless as possible. The buyers should be able to purchase something with minimum interactions possible. However, convenience should not compromise the security. The application should take the privacy and confidentiality of the customer as one of its top priorities.
 
+Specific application requirements and major use cases would be discussed later in the document. However, any specific situation may evolve over time and development team may consider adding some feature or reconsider implimenting already mentioned features.
 
 ## Specific Requirements
 `This section is still empty`
