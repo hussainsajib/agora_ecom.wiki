@@ -1,3 +1,26 @@
+<!-- MarkdownTOC -->
+
+- Introduction
+	- Purpose
+	- Scope
+	- Terminologies
+	- Contributor
+	- Document Overview
+- Application Overview
+- Specific Requirements
+	- Requirements of Seller/Admin
+- Use Cases
+- Design Considerations
+- Architectural Design
+- System Design
+- Database Design
+- Security Design
+- Release Plan
+- References
+- Appendices
+
+<!-- /MarkdownTOC -->
+
 ## Introduction
 The Software Design Document (SDD) for any application is expected to provide detailed information about the application in focus. 
 
@@ -34,7 +57,10 @@ From the buyer's point-of-view, this application should be as effortless as poss
 Specific application requirements and major use cases would be discussed later in the document. However, any specific situation may evolve over time and development team may consider adding some feature or reconsider implimenting already mentioned features.
 
 ## Specific Requirements
-`This section is still empty`
+This is an application that is heavily based on interactions (both user and admin) and data. So, the application is expected to do something in a certain way. Also, this is expected to have some features to cater the requirements of the both parties. In our analysis of the requirements, would then segregate the requirements of seller/admin and user/customers.
+
+### Requirements of Seller/Admin
+The
 
 
 
