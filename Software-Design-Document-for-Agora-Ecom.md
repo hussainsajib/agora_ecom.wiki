@@ -10,7 +10,8 @@
 - Application Overview
 - Specific Requirements
 	- Requirements of Seller/Admin
-- Requirements of Buyer/User
+	- Requirements of Buyer/User
+	- Advanced Requirements
 - Use Cases
 - Design Considerations
 - Architectural Design
@@ -70,18 +71,30 @@ This is an application that is heavily based on interactions (both user and admi
 * Query information
 * Dashboard with analysis
 * Run additional queries/analysis
+* Dashboard for sales analysis
+* Send emails to customers
 
-## Requirements of Buyer/User
+### Requirements of Buyer/User
 * View all products
 * View products based on a category
 * View a specific product
+* Search for a product
 * Add a product to cart
-* Change the quantity of the product in cart
+* Remove a product from the cart
 * View and modify the cart
 * Make payments for the products
 * Check the order
 * Cancel an order
 * Track an order
+
+### Advanced Requirements
+* Parties should be able to send messages
+* Email subscription system
+* Auto email sending
+* Chatbot
+* Product reporting system
+* Complaint system
+* Inventory Management System for seller
 
 ## Use Cases
 `This section is still empty`
