@@ -52,9 +52,11 @@ This document is divided into several sections. The second section talks about t
 
 
 ## Application Overview
-The application is a RESTful web service for e-commerce. The main purpose of this application would be to facilitate both buying and selling of unforeseen types of products. Although this application is expected to serve only one vendor, it should make the management of the product lines effortless. The vendor should also be able to sell different types of products using this platform.
+The application would be a modular and decoupled e-commerce platform that is easily replicable and easily deployable. There are numerous e-commerce platforms ou there. However, the main purpose of building this was to create a structure that can be easily used by small to medium business owners to build and deploy their own e-commerce website. For this reason, the application has to be dynamic, abstracted, modular, and decoupled. On top of that, it should be built in such a way that it can be deployed with least amount of configurations.
 
-From the buyer's point-of-view, this application should be as effortless as possible. The buyers should be able to purchase something with minimum interactions possible. However, convenience should not compromise the security. The application should take the privacy and confidentiality of the customer as one of its top priorities.
+The main purpose of this application would be to facilitate both buying and selling of unknown types of products, because we are trying to build a generic system of e-commerce. Although this application is expected to serve only one vendor, it should make the management of the product lines effortless. The vendor should also be able to sell different types of products using the same platform.
+
+From the buyer's point-of-view, this application should be as effortless as possible. The buyers should be able to purchase something with minimum number of  interactions. However, convenience should not compromise the security. The application should take the privacy and confidentiality of the customer as one of its top priorities.
 
 Specific application requirements and major use cases would be discussed later in the document. However, any specific situation may evolve over time and development team may consider adding some feature or reconsider implimenting already mentioned features.
 
@@ -89,14 +91,12 @@ This is an application that is heavily based on interactions (both user and admi
 
 ## Design Considerations
 One of the major design consideration for the application was to make it RESTful. The reasons behind this considerting are:
+
 * Separation of concern (SOC)
 * Keeping the implementation of front-end independent
 * Serving information with minimal latency
 
 Another major design consideration was to keep things modular and decoupled. This would make the implementation and modification of the application. This would also be congruent to Agile development methodology. Also the implementation would follow Model-View-Controller (MVC) design pattern to follow through with modularity and decoupling principles.
-
-
-
 
 
 ## Architectural Design
