@@ -15,6 +15,8 @@
 - Major Use Cases
 	- User Authentication System
 	- Product Management System
+	- Cart Management System
+	- Order Management System
 - Design Considerations
 - Architectural Design
 - System Design
@@ -113,7 +115,11 @@ This is an application that is heavily based on interactions (both user and admi
 ### Product Management System
 ![Use case diagram for product management system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_product_management_system.svg)
 
+### Cart Management System
+![Use case diagram for cart management system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_cart_management_system.svg)
 
+### Order Management System
+![Use case diagram for order management system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_order_management_system.svg)
 
 
 
