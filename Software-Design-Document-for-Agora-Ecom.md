@@ -12,7 +12,8 @@
 	- Requirements of Seller/Admin
 	- Requirements of Buyer/User
 	- Advanced Requirements
-- Use Cases
+- Major Use Cases
+	- User authentication system
 - Design Considerations
 - Architectural Design
 - System Design
@@ -75,6 +76,13 @@ This is an application that is heavily based on interactions (both user and admi
 * Send emails to customers
 
 ### Requirements of Buyer/User
+* Register a new account with email address
+* Register a new account with social accounts
+* Login to the account
+* Reset Password
+* Change personal information
+* Delete account
+* Suspend account
 * View all products
 * View products based on a category
 * View a specific product
@@ -96,8 +104,12 @@ This is an application that is heavily based on interactions (both user and admi
 * Complaint system
 * Inventory Management System for seller
 
-## Use Cases
-`This section is still empty`
+## Major Use Cases
+
+### User authentication system
+![Use case diagram of user authentication system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_user_authentication_system.svg)
+
+
 
 
 
