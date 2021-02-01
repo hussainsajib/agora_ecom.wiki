@@ -13,7 +13,8 @@
 	- Requirements of Buyer/User
 	- Advanced Requirements
 - Major Use Cases
-	- User authentication system
+	- User Authentication System
+	- Product Management System
 - Design Considerations
 - Architectural Design
 - System Design
@@ -106,9 +107,11 @@ This is an application that is heavily based on interactions (both user and admi
 
 ## Major Use Cases
 
-### User authentication system
+### User Authentication System
 ![Use case diagram of user authentication system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_user_authentication_system.svg)
 
+### Product Management System
+![Use case diagram for product management system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_product_management_system.svg)
 
 
 
@@ -143,7 +146,7 @@ Another major design consideration was to keep things modular and decoupled. Thi
 
 
 ## Database Design
-![Database design diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/agora_erd.svg)
+![Entity Relationship Diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/agora_erd.svg)
 
 
 
