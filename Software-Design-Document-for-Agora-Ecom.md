@@ -128,23 +128,21 @@ This is an application that is heavily based on interactions (both user and admi
 
 
 ## Design Considerations
-One of the major design consideration for the application was to make it RESTful. The reasons behind this considerting are:
+The major design considerations for this service are:
 
-* Separation of concern (SOC)
+* Easily customizable
+* Deployable with minimal configuration
+* Modular and decoupled in nature
 * Keeping the implementation of front-end independent
 * Serving information with minimal latency
-
-Another major design consideration was to keep things modular and decoupled. This would make the implementation and modification of the application. This would also be congruent to Agile development methodology. Also the implementation would follow Model-View-Controller (MVC) design pattern to follow through with modularity and decoupling principles.
-
+* Keep personally identifiable information of customer secure
 
 ## Architectural Design
-`This section is still empty`
+We will be following MVC architectural design pattern to implement this application. MVC stands for _Model-View-Controller_. This would make the implementation and modification of the application easier. This would also be congruent to our primary goal to design and create a e-commerce platform that can be easily deployable and customizable for different scenario. 
 
+In addition, this application will be primarily divided into two sections: backend and frontend. The backend will be responsible for most of the logic, persisting data, and serving the data. The frontend will be completely segregated from the back and will handle the user interface (UI) of the application. The UI will depend primarily on the requirements of the vendor and can have customizable implementation for cross platform devices. This means that the UI could be only web-based, mobile-based, or both. To achieve this, we will implement the backend as a web service rather than a web application. Moreover, as RESTful is currently the defacto standard for web services, the backend will be a RESTful Web Service giving access to some states and functionality.
 
-
-
-
-
+In essence, the backend will primarily dictate the _Model_ and _Controller_ portion of the design and serve the data that can be used for the _View_ part. On the other hand, the frontend will handle how the data is rendered to make the UI, the _View_ part.
 
 
 ## System Design
