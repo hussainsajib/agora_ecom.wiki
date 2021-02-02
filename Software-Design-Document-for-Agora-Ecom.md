@@ -146,7 +146,7 @@ In essence, the backend will primarily dictate the _Model_ and _Controller_ port
 
 
 ## System Design
-`This section is still empty`
+![system design diagram on aws](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/system_design.svg)
 
 
 
