@@ -17,6 +17,7 @@
 	- Product Management System
 	- Cart Management System
 	- Order Management System
+- Domain Class Diagram
 - Design Considerations
 - Architectural Design
 - System Design
@@ -121,6 +122,9 @@ This is an application that is heavily based on interactions (both user and admi
 ### Order Management System
 ![Use case diagram for order management system](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/use_case_order_management_system.svg)
 
+
+## Domain Class Diagram
+![Domain class diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/domain_class_diagram.svg)
 
 
 ## Design Considerations
