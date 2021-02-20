@@ -1,31 +1,31 @@
 **Table of Contents**
-<!-- MarkdownTOC autlink="true" bracket="round" -->
+<!-- MarkdownTOC autolink="true" bracket="round" -->
 
-- Introduction
-	- Purpose
-	- Scope
-	- Terminologies
-	- Contributor
-	- Document Overview
-- Application Overview
-- Specific Requirements
-	- Requirements of Seller/Admin
-	- Requirements of Buyer/User
-	- Advanced Requirements
-- Major Use Cases
-	- User Authentication System
-	- Product Management System
-	- Cart Management System
-	- Order Management System
-- Domain Class Diagram
-- Design Considerations
-- Architectural Design
-- System Design
-- Database Design
-- Security Design
-- Release Plan
-- References
-- Appendices
+- [Introduction](#introduction)
+	- [Purpose](#purpose)
+	- [Scope](#scope)
+	- [Terminologies](#terminologies)
+	- [Contributor](#contributor)
+	- [Document Overview](#document-overview)
+- [Application Overview](#application-overview)
+- [Specific Requirements](#specific-requirements)
+	- [Requirements of Seller/Admin](#requirements-of-selleradmin)
+	- [Requirements of Buyer/User](#requirements-of-buyeruser)
+	- [Advanced Requirements](#advanced-requirements)
+- [Major Use Cases](#major-use-cases)
+	- [User Authentication System](#user-authentication-system)
+	- [Product Management System](#product-management-system)
+	- [Cart Management System](#cart-management-system)
+	- [Order Management System](#order-management-system)
+- [Domain Class Diagram](#domain-class-diagram)
+- [Design Considerations](#design-considerations)
+- [Architectural Design](#architectural-design)
+- [System Design](#system-design)
+- [Database Design](#database-design)
+- [Security Design](#security-design)
+- [Release Plan](#release-plan)
+- [References](#references)
+- [Appendices](#appendices)
 
 <!-- /MarkdownTOC -->
 
