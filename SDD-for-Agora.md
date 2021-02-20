@@ -132,7 +132,6 @@ This is an application that is heavily based on interactions (both user and admi
 ## Domain Class Diagram
 ![Domain class diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/domain_class_diagram.svg)
 
-
 ## Design Considerations
 The major design considerations for this service are:
 
@@ -150,19 +149,11 @@ In addition, this application will be primarily divided into two sections: backe
 
 In essence, the backend will primarily dictate the _Model_ and _Controller_ portion of the design and serve the data that can be used for the _View_ part. On the other hand, the frontend will handle how the data is rendered to make the UI, the _View_ part.
 
-
 ## System Design
 ![system design diagram on aws](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/system_design.svg)
 
-
-
-
-
-
 ## Database Design
 ![Entity Relationship Diagram](https://raw.githubusercontent.com/HussainIslam/agora_ecom/master/design_assets/agora_erd.svg)
-
-
 
 ## Security Design
 Since this project will be a RESTful Web Service, we will need to adhere to the requirements of the REST. For this we will follow the guidelines suggested by [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html). Among all the considerations, the main ones regarding the security are:
