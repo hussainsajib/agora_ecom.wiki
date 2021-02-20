@@ -159,7 +159,8 @@ In essence, the backend will primarily dictate the _Model_ and _Controller_ port
 
 
 ## Security Design
-`This section is still empty`
+Since this project will be a RESTful Web Service, we will need to adhere to the requirements of the REST. For this we will follow the guidelines suggested by [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html). Among all the considerations, the main ones regarding the security are:
+* Authentication and Authorization: The authentication and authorization of users would be done through Token-based authentication. This is perfectly aligns with the application design that we are considering; the frontend and backend would be decoupled with the frontend could be implemented for web and/or mobile. For this reason, Session-based authentication would not be suitable. Then we would implement the Tokens using JWT because that is currently the defacto standard for RESTful services. Now, we would encrypt our token using signatures as signatures would cover a wider range of services and scope compared to MACs (Message Authentication Code) [RFC7515](https://tools.ietf.org/html/rfc7515#section-10.5). Other security measurements offered by OWASP would also be considered. 
 
 
 
