@@ -24,6 +24,11 @@
 - [Database Design](#database-design)
 - [Security Design](#security-design)
 	- [Authentication and Authorization](#authentication-and-authorization)
+	- [Password Management Policy](#password-management-policy)
+	- [Additional Identity Management Features](#additional-identity-management-features)
+	- [Data at Rest](#data-at-rest)
+	- [Data in Transit](#data-in-transit)
+	- [Loggin and Monitoring](#loggin-and-monitoring)
 - [Release Plan](#release-plan)
 - [References](#references)
 - [Appendices](#appendices)
@@ -163,9 +168,39 @@ In essence, the backend will primarily dictate the _Model_ and _Controller_ port
 Since this project will be a RESTful Web Service, we will need to adhere to the requirements of the REST. For this we will follow the guidelines suggested by [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html). Among all the considerations, the main ones regarding the security are:
 
 ### Authentication and Authorization
-The authentication and authorization of users would be done through Token-based authentication. This is perfectly aligns with the application design that we are considering; the frontend and backend would be decoupled with the frontend could be implemented for web and/or mobile. For this reason, Session-based authentication would not be suitable. Then we would implement the Tokens using JWT because that is currently the defacto standard for RESTful services. Now, we would encrypt our token using signatures as signatures would cover a wider range of services and scope compared to MACs (Message Authentication Code) [RFC7515](https://tools.ietf.org/html/rfc7515#section-10.5). Other security measurements offered by OWASP would also be considered. 
+The authentication and authorization of users would be done through Token-based authentication. This is perfectly aligns with the application design that we are considering; the frontend and backend would be decoupled with the frontend could be implemented for web and/or mobile. For this reason, Session-based authentication would not be suitable. Then we would implement the Tokens using JWT because that is currently the defacto standard for RESTful services. Now, we would encrypt our token using signatures as signatures would cover a wider range of services and scope compared to MACs (Message Authentication Code) [RFC7515](https://tools.ietf.org/html/rfc7515#section-10.5). Other security measurements offered by OWASP would also be considered.
 
+### Password Management Policy
+The service will enforce strict password management policy following Memorized Secrets section of [NIST SP 800-63B](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf). This would include:
 
+* Minimum password length of 8 characters
+* Maximum password lenght of 128 characters
+* Password should contain combination of lowercase, uppercase, number, and special character 
+* Password can contain any Unicode characters
+* Advised to change at least every 6 months
+* Three wrong attemps with exponentially lock the account
+* Last 10 passwords cannot be repeated
+
+### Additional Identity Management Features
+The service will offer some additional security features that the customer will be able to choose and pick based on their need and convenience:
+
+* Password reset for forgotten password
+* Manually change password
+* Manually set a password, if it was not set at the time of account creation
+* Activate account by verifying their email address
+* Add mobile phone number to recover account
+* Enable Multi-Factor Authentication
+* Enable security questions to recover account
+* Enable Single Sign-On (SSO) using OpenID
+
+### Data at Rest
+Data at rest would be primarily kept in RDBMS without being being encrypted. However, password and other sensitive data, including PII, are an exception to this rule.
+
+### Data in Transit
+The service will transport data only over HTTPS to make it secure. 
+
+### Loggin and Monitoring
+The application will also include event logging and monitoring to make a security responsive application. However, the details of this will be updated as the application progresses further.
 
 
 ## Release Plan
