@@ -1,5 +1,5 @@
 **Table of Contents**
-<!-- MarkdownTOC -->
+<!-- MarkdownTOC autlink="true" bracket="round" -->
 
 - Introduction
 	- Purpose
